@@ -15,14 +15,18 @@ A multi-threaded job scheduler built in Java 17 using `ThreadPoolExecutor` and `
 
 ## Project Structure
 
-src/main/java/scheduler/
-├── Main.java
-├── model/
-│   └── Job.java
-└── core/
-├── JobScheduler.java
-└── JobQueue.java
-
+```
+src/
+└── main/
+    └── java/
+        └── scheduler/
+            ├── Main.java
+            ├── model/
+            │   └── Job.java
+            └── core/
+                ├── JobScheduler.java
+                └── JobQueue.java
+```
 ## How to Run
 ```bash
 javac -d out src/main/java/scheduler/**/*.java src/main/java/scheduler/*.java
